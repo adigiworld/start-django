@@ -1,0 +1,44 @@
+# To create a .gitignore file for a Django project, 
+# you should include files and directories that are auto-generated, 
+# environment-specific, or not meant to be tracked in version control. 
+# Here's a typical .gitignore file for a Django project:
+# Plaintext# Python-related files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.env
+
+# Django-related files
+db.sqlite3
+*.log
+*.pot
+*.py[co]
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Static and media files
+/staticfiles/
+/media/
+
+# Migrations (optional, if you don't want to track them)
+**/migrations/*.py
+!**/migrations/__init__.py
+
