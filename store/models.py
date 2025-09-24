@@ -65,6 +65,7 @@ class OrderItem(models.Model):
 class Address(models.Model):
     street = models.CharField(max_length=255)
     city = models.CharField(max_length=255)
+    zip = models.CharField(max_length=10, default="000-000")
     customer = models.ForeignKey(Customer, on_delete=models.CASCADE)
 
 
