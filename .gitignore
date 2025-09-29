@@ -15,6 +15,7 @@ db.sqlite3
 *.pot
 *.py[co]
 *.sqlite3
+*.sql
 
 # Virtual environment
 venv/
